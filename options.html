@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BOSS直聘职位发布时间 - 设置</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="settings">
+      <h1>BOSS直聘职位发布时间</h1>
+      <p class="intro">控制发布时间标签的显示和详情页读取行为。</p>
+      <label class="setting-row">
+        <span>
+          <strong>显示发布时间</strong>
+          <small>在职位列表和职位详情页显示标签</small>
+        </span>
+        <input id="enabled" type="checkbox" role="switch">
+      </label>
+      <label class="setting-row">
+        <span>
+          <strong>自动读取详情页</strong>
+          <small>列表卡片没有时间时，从职位详情页读取</small>
+        </span>
+        <input id="autoFetch" type="checkbox" role="switch">
+      </label>
+      <p id="saved" class="saved" role="status" aria-live="polite"></p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

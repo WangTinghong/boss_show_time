@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "BOSS直聘职位发布时间",
+  "version": "1.0.0",
+  "description": "在 BOSS 直聘职位列表和详情页显示职位发布时间。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhipin.com/*",
+        "https://zhipin.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "BOSS直聘职位发布时间"
+  }
+}
